@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: rgb(139, 139, 139);
+  padding: 20px;
+}
+
+h1 {
+  font-family: Impact, Arial, sans-serif;
+  font-size: 48px;
+  text-transform: uppercase;
+  color: white;
+}
+
+#destacado {
+  background-color: yellow;
+  font-size: 32px;
+  padding: 15px;
+}
+
+.oferta {
+  font-weight: bold;
+  color: red;
+  font-size: 20px;
+}

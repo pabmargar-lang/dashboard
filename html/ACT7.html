@@ -1,0 +1,100 @@
+<html>
+
+<head>
+
+</head>
+
+<body>
+
+        <form action="">
+
+                <fieldset>
+
+                        <legend>Informacion de alumno</legend>
+                        <label for="Nombre">Nombre completo</label>
+                        <input type="text" name="Nombre" placeholder="Nombre..." required>
+
+                        <p></p>
+
+                        <label for="Nombre">Numero de contato</label>
+                        <input type="tel" name="Nombre" placeholder="Numero de contacto" required>
+
+                        <p></p>
+
+                        <label for="Nombre">Gmail</label>
+                        <input type="gmail" name="Nombre" placeholder="Gmail" required>
+
+                        <p></p>
+
+                        <label for="Nombre">Fecha de nacimiento</label>
+                        <input type="date" name="Nombre" placeholder="Fecha de nacimiento" required>
+
+                </fieldset>
+
+
+                <fieldset>
+                         <legend>Destino</legend>
+
+        </form>
+        <select name="" id="">
+                <option value="Cad">Cadiz</option>
+                <option value="Run">Rumania</option>
+                <option value="Mur">Murcia</option>
+                <option value="Bos">Bosnia</option>
+        </select>
+
+        </fieldset>
+
+                <fieldset>
+                        <legend>Alojamiento</legend>
+
+                        <p>Tipo de alojamiento:</p>
+                        <label><input type="radio" name="alojamiento" value="hotel"> Hotel</label>
+                        <label><input type="radio" name="alojamiento" value="apartamento"> Apartamento</label>
+                        <label><input type="radio" name="alojamiento" value="albergue"> Albergue</label>
+
+                        <p>
+                                <label>
+                                        <input type="checkbox" id="acompanado" name="acompanado">
+                                        ¿Viajará con acompañante?
+                                </label>
+                        </p>
+
+                        <p id="campo-acompanante" style="display: none;">
+                                <label for="acompanante">Nombre del acompañante:</label>
+                                <input type="text" id="acompanante" name="acompanante">
+                        </p>
+                </fieldset>
+
+                <fieldset>
+                        <legend>Informacion extra</legend>
+
+                        <p>
+                                <label for="color">Color de maleta:</label>
+                                <input type="color" id="color" name="color">
+                        </p>
+
+                        <p>
+                                <label for="hora">Hora preferida de salida:</label>
+                                <input type="time" id="hora" name="hora">
+                        </p>
+
+                        <p>
+                                <label for="autorizacion">Autorización de viaje (opcional):</label>
+                                <input type="file" id="autorizacion" name="autorizacion">
+                        </p>
+
+                        <p>
+                        <p>
+                                <label for="comentarios">Comentarios o peticiones especiales:</label>
+                                <input type="text" id="comentarios" name="comentarios">
+                        </p>
+                        </p>
+                </fieldset>
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Restablecer</button>
+
+</body>
+
+</html>
