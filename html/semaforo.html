@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semáforo de tráfico</title>
+  <link rel="stylesheet" href="../css/semaforo.css">
+</head>
+<body>
+  <h1>Semáforo</h1>
+
+ <div class="semaforo">
+  <div class="luz rojo" id="luz-rojo"></div>
+  <div class="luz amarillo" id="luz-amarillo"></div>
+  <div class="luz verde" id="luz-verde"></div>
+</div>
+
+  <div class="formulario">
+    <input type="text" id="color" placeholder="rojo, amarillo o verde">
+    <button onclick="comprobar()">Comprobar</button>
+  </div>
+
+  <p id="resultado"></p>
+
+  <script src="../js/semaforo.js"></script>
+</body>
+</html>

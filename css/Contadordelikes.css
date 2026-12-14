@@ -1,0 +1,22 @@
+body {
+    background: #b9b6b6;
+    text-align: center;
+    padding-top: 80px;
+  }
+  h1 {
+    color: #333;
+  }
+  button {
+    font-size: 60px;
+    color: #999;
+  }
+  button.activo {
+    color: red;
+  }
+  #numero {
+    font-size: 40px;
+    margin: 20px 0 5px;
+  }
+  #texto {
+    color: #555;
+  }
